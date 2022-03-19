@@ -26,7 +26,7 @@ En el presente documento se realiza la especificación de los diferentes actores
 |Fecha|	19/03/2022|
 
 ### Especificación de Casos de uso
-
+Ver Historial
 |Caso de Uso CU|	Ver Historial|
 |------|--------|
 |Fuentes|	El caso de uso se sustenta en la imagen de arriba.|
@@ -40,6 +40,7 @@ En el presente documento se realiza la especificación de los diferentes actores
 |Autor|	Nauzet Pestano Martín|
 |Fecha|	19/03/2022|
 
+Elegir juego
 |Caso de Uso CU|Elegir juego|
 |------|--------|
 |Fuentes|	El caso de uso se sustenta en la imagen de arriba.|
