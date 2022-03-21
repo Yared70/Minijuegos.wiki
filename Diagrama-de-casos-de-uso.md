@@ -15,7 +15,7 @@ En el presente documento se realiza la especificación de los diferentes actores
 
 ### Jugador
 
-|Actor|	GPS|
+|Actor|	Jugador|
 |------|--------|
 |Descripción|	Usuario destinado a usar la aplicación|
 |Características|	|
