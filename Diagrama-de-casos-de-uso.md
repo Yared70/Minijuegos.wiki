@@ -1,11 +1,16 @@
+<div align="justify">
+
+
+
 ## Introducción
 El presente documento especifica el diagrama de casos de uso de la aplicación Minijuegos.
 
 Este documento trata a grandes rasgos, los casos de uso identificados, así como los actores que intervienen en ellos.
 
 
-
-![](https://github.com/Yared70/proyecto-ets/blob/feature_5/Imagenes/ProyectoETS.drawio.png)
+<div align="center">
+<img src="https://github.com/Yared70/proyecto-ets/blob/feature_5/Imagenes/ProyectoETS.drawio.png">
+</div>
 
 ## Descripción
 Aplicación en la que puedes jugar a 3 minijuegos que son el juego de la serpiente, el ahoracado y un juego pokemon.
@@ -54,3 +59,4 @@ Elegir juego
 |Autor|	Nauzet Pestano Martín|
 |Fecha|	19/03/2022|
 
+</div>
