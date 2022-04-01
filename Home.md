@@ -12,13 +12,8 @@ Se va a realizar el proyecto con 3 minijuegos, el 1º minijuego será el juego d
   
   
   
-  ========================================================================================
   
   
-  # English
-  
-  ## Proyect Entornos de Desarrollo: Minijuegos
-  The project is going to be done with 3 minigames, the 1st minigame will be the hangman game, the 2nd minigame   will be the snake game and the 3rd will be a text based on Pokemon minigame.
 
 
   
