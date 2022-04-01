@@ -44,7 +44,7 @@ View History
 |Author| Nauzet Pestano Martin |
 |Date| 03/19/2022|
 
-choose game
+Choose game
 |Use Case CU|Choose game|
 |------|--------|
 |Sources| The use case is based on the image above.|
