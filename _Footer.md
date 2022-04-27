@@ -1,6 +1,6 @@
-Proyecto Minijuegos
+## Proyecto Minijuegos
 
-Autores
+### Autores
 
 Nauzet [NauzetPM](https://github.com/NauzetPM)
 
