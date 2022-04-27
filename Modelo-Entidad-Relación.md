@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://github.com/Yared70/proyecto-ets/blob/feature_7/Imagenes/ER_proyectoETS.drawio.png">
+<img src="https://github.com/Yared70/Minijuegos/blob/main/Imagenes/diagrama_ER.png">
 </div>
 
 </div>
